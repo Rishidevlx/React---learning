@@ -1,33 +1,33 @@
-# Style ku namma React Bootstrap library ah use pana porom 
+# Fake Server
 
-Website : React bootstrap
+1. Frontend developers data va eduthu frontend la display pandrathu data venum andha data server la irukum so backend Dev ah depend pani irukanum
 
-1. install and import 
+2. Adhukaga dhan Fake Server use panuvom 
 
-2. Now import bootstrap also in node_modules
+# Install :
 
-import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
+npm i json-sever -g / npm i json-server
 
-So that style applied 
+# Get fake data from this link 
 
-## Side effect (UseEffect)
+https://fakestoreapi.com/products
 
-# UseEffect() => idhula 2 argu pass panuvanga 
+# Add a new file db.json
 
-1. Call back func
+data va apdiyae podama key set panitu copy pana data va potuko 
 
-2. Dependancies Array
+eg "Products" : [Copied data] 
+
+# Start Command : 
+
+json-server --watch db.json --port 4000
+
+Now we created a end point like : http://localhost:4000/fakeuser / products
+
+these are the REST API 
 
 
-# Call back func 
 
-1. indha call back func la kudutha logic dhan everything render agum bothu execute agum 
-
-# dependancies Array 
-
-1. indha array la andha state ah nama kudupom 
-
-2. So , andha state update agum bothu matum adhula ulla call back func execute agum 
 
 
 
