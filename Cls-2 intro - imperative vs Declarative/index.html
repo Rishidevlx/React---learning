@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Vs React</title>
+    <!-- react CND link -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script> 
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<!-- Babel CND link - to convert react into Js code  -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+
+    <div id="Root"> </div>
+    <div id="Root - react"> </div>
+
+    
+    <script>
+        let Root = document.getElementById("Root");
+        let head = document.createElement("h1");
+        head.innerText = "Javascript - Imperative ";
+        Root.appendChild(head);
+    </script>
+
+<!------------------------ -->
+    <!--  React ah CND link vachu import panalam   -->
+<script type="text/jsx">
+
+  let Root1 = document.getElementById("Root - react");
+    ReactDOM.render(<h1>React - Declarative </h1>, Root1);
+</script>
+
+    
+
+</body>
+</html>
