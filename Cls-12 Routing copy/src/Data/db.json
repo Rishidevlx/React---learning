@@ -241,9 +241,9 @@
       }
     }
   ],
-  "fakeuser" : {
-    "id" : 1,
-    "Uname" : "Rishi",
+  "fakeuser": {
+    "id": 1,
+    "Uname": "Rishi",
     "Age": 19
   }
 }
